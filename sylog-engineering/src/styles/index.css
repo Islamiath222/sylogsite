@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { @apply font-sans text-corp bg-white antialiased; font-size: 1.0625rem; line-height: 1.7; }
+  h1, h2, h3, h4 { @apply font-display text-navy; letter-spacing: -0.02em; line-height: 1.12; text-wrap: balance; overflow-wrap: break-word; }
+  h1 { @apply font-extrabold; font-size: clamp(1.9rem, 5.2vw + .55rem, 3.75rem); }
+  h2 { @apply text-3xl font-bold sm:text-4xl; }
+  h3 { @apply text-xl font-bold sm:text-2xl; }
+  :focus-visible { outline: 3px solid #13B6EB; outline-offset: 3px; border-radius: 2px; }
+  ::selection { background: #13B6EB; color: #062745; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-10; }
+  .section { @apply py-16 sm:py-20 lg:py-28; }
+  .eyebrow { @apply font-display text-xs font-bold uppercase tracking-[0.22em] text-eng; }
+  .skip-link { @apply absolute left-4 top-[-4rem] z-[100] rounded bg-navy px-4 py-2 font-semibold text-white focus:top-4; }
+  .prose-sylog p { @apply mb-5; }
+}
+
+@keyframes marquee-right {
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0%, 0, 0); }
+}
+
+.marquee-track-right {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-right 34s linear infinite !important;
+}
+
+.marquee-track-right:hover {
+  animation-play-state: paused !important;
+}
