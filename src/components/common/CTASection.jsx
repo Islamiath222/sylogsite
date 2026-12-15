@@ -3,7 +3,7 @@ import Button from './Button.jsx';
 import { reveal } from '../../lib/motion.js';
 
 export default function CTASection({
-  title = 'Let’s Build Better Infrastructure Together',
+  title = 'Let’s build better infrastructure together',
   text = 'Whether you are evaluating aging assets, building an asset management program or planning rehabilitation, we welcome the opportunity to discuss your infrastructure challenges.',
   label = 'Discuss Your Project',
 }) {

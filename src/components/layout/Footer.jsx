@@ -64,7 +64,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-site flex flex-col gap-2 py-6 text-sm text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} {company.name}. All rights reserved.</p>
-          <p>{company.name} is a {company.parent} company.</p>
+          <p>A {company.parent} Company</p>
         </div>
       </div>
     </footer>

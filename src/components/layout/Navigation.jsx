@@ -65,11 +65,6 @@ function DropdownItem({ item }) {
             className="absolute left-0 top-full z-50 w-[min(34rem,90vw)] pt-3"
           >
             <ul className="grid grid-cols-1 gap-x-2 border-t-2 border-innov bg-white p-3 shadow-lift sm:grid-cols-2">
-              <li className="sm:col-span-2">
-                <Link to={item.to} className="block px-3 py-2 font-display text-xs font-bold uppercase tracking-[0.18em] text-eng hover:text-navy">
-                  All {item.label.toLowerCase()}
-                </Link>
-              </li>
               {item.children.map((c) => (
                 <li key={c.to}>
                   <Link to={c.to} className="block rounded-sm px-3 py-2.5 text-[0.95rem] font-medium text-navy transition-colors hover:bg-innov-soft hover:text-eng">

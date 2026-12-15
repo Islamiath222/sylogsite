@@ -35,7 +35,7 @@ export default function Technology() {
                     const Icon = getIcon(it.icon);
                     return (
                       <li key={it.title} className="flex items-start gap-4">
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-navy text-innov"><Icon aria-hidden="true" size={19} /></span>
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-white text-eng"><Icon aria-hidden="true" size={22} /></span>
                         <span className="pt-1.5 font-display font-bold leading-snug text-navy">{it.title}</span>
                       </li>
                     );

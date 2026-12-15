@@ -19,7 +19,7 @@ export default function WhySylog() {
             return (
               <motion.li key={it.title} {...stagger(i % 2)} className="border-t-2 border-navy pb-8 pt-6">
                 <div className="flex items-center justify-between">
-                  <span className="flex h-12 w-12 items-center justify-center bg-navy text-innov"><Icon aria-hidden="true" size={22} /></span>
+                  <span className="flex h-12 w-12 items-center justify-center border border-corp-line bg-white text-eng"><Icon aria-hidden="true" size={22} /></span>
                   <span className="font-display text-4xl font-extrabold text-navy/10">0{i + 1}</span>
                 </div>
                 <h3 className="mt-5 !text-xl">{it.title}</h3>
